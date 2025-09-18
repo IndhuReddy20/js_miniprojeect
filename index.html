@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        Body {
+            font-family: Arial, sans-serif;
+            font-size: 30px;
+            /* background-color: #c3dae7; */
+            padding: 30px;
+            text-align: center;
+            margin: 70px;
+            animation:background-change 3s infinite;
+        }
+        label {
+            font-weight: bold;
+            margin-right: 10px;
+            color: #45097d;
+        }
+        input[type="text"] {
+            width: 200px;
+            padding: 5px;
+            height: 20px;
+            margin-right: 25px;
+        }
+        button {
+            padding: 5px 10px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #007BFF;
+            color: white;
+        }
+        button:active {
+            background-color: #06b300;
+        }
+        #city{
+            border: 3px solid black;
+            background-color: rgb(223, 227, 231);
+            height: 30px;
+            font-size: 20px;
+            font-weight: bold;
+        }
+        #main{
+            margin-top: 20px;
+            font-size: 30px;
+            font-weight: bold;
+            color: #650d5b;
+        }
+        @media screen and (max-width: 600px) {
+            body {
+                font-size: 20px;
+                margin: 20px;
+            }
+            input[type="text"] {
+                width: 150px;
+                height: 25px;
+                font-size: 16px;
+            }
+            button {
+                padding: 7px 8px;
+                font-size: 16px;
+            }
+            #main {
+                font-size: 20px;
+            }
+            
+        }
+        @keyframes background-change {   
+            0% { background-color: #d178c7; }
+            10%{ background-color: #b58e85; }
+            25% { background-color: #90bac6; }
+            50% { background-color: #ddacc4; }
+            75% { background-color: #ebc6ed; }
+            90% { background-color: #d1aba2; }
+            100% { background-color: #e0badc; }
+            
+        }
+    </style>
+</head>
+<body>
+    <div class="container"></div>
+    <label>Get Weather</label><br>
+    <input type="text" nam="city" id="city" placeholder="Enter city name"><br>
+    <button onclick="getWeather()">Submit</button>
+    <div id="main"></div>
+    <script src="index.js"></script>
+</body>
+</html>
